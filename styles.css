@@ -9,10 +9,23 @@ body {
 
 h1 {
     text-align: center;
-    color: #333;
+    color: navy;
     margin-bottom: 30px;
     font-family: fantasy;
-    font-size: 36px;
+    font-size: 46px;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+.logo {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
 }
 
 #character {
